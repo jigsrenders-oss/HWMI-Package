@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test artifacts
+.pytest_cache/
+
+# Local secrets (Scaffold 4)
+*.der
+*.pem
+*.key
+
+# Audit cache
+.engram_vault/

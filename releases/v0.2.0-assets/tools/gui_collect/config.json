@@ -1,0 +1,68 @@
+{
+    "active_game": "hsr",
+    "targeted_analysis_enabled": true,
+    "reverse_shapekeys_hsr": true,
+    "reverse_shapekeys_zzz": false,
+    "game": {
+        "zzz": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": true,
+                "delete_frame_analysis": false
+            },
+            "targeted_options": {
+                "force_dump_dds": true,
+                "dump_rt": false,
+                "symlink": false,
+                "share_dupes": false
+            }
+        },
+        "hsr": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": true,
+                "delete_frame_analysis": true
+            },
+            "targeted_options": {
+                "force_dump_dds": false,
+                "dump_rt": false,
+                "symlink": false,
+                "share_dupes": false
+            }
+        },
+        "gi": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": false,
+                "delete_frame_analysis": true
+            },
+            "targeted_options": {
+                "force_dump_dds": true,
+                "dump_rt": true,
+                "symlink": false,
+                "share_dupes": false
+            }
+        },
+        "hi3": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": true,
+                "delete_frame_analysis": true
+            },
+            "targeted_options": {
+                "force_dump_dds": true,
+                "dump_rt": false,
+                "symlink": false,
+                "share_dupes": false
+            }
+        }
+    }
+}

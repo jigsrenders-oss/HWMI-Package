@@ -1,0 +1,58 @@
+{
+    "active_game": "zzz",
+    "targeted_analysis_enabled": false,
+    "game": {
+        "zzz": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "C:\\Users\\Tency\\Desktop\\_xxmi_launcher\\gui_collect\\Test\\_Extracted",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": true,
+                "delete_frame_analysis": false
+            },
+            "targeted_options": {
+                "force_dump_dds": false,
+                "dump_rt": true
+            }
+        },
+        "hsr": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "C:\\Users\\Tency\\Desktop\\_xxmi_launcher\\gui_collect\\Test\\_Extracted",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": true,
+                "delete_frame_analysis": false
+            },
+            "targeted_options": {
+                "force_dump_dds": false,
+                "dump_rt": true
+            }
+        },
+        "gi": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "C:\\Users\\Tency\\Desktop\\_xxmi_launcher\\gui_collect\\Test\\_Extracted",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": true,
+                "delete_frame_analysis": false
+            },
+            "targeted_options": {
+                "force_dump_dds": false,
+                "dump_rt": true
+            }
+        },
+        "hi3": {
+            "frame_analysis_parent_path": "",
+            "extract_path": "C:\\Users\\Tency\\Desktop\\_xxmi_launcher\\gui_collect\\Test\\_Extracted",
+            "game_options": {
+                "clean_extract_folder": true,
+                "open_extract_folder": true,
+                "delete_frame_analysis": false
+            },
+            "targeted_options": {
+                "force_dump_dds": false,
+                "dump_rt": true
+            }
+        }
+    }
+}
